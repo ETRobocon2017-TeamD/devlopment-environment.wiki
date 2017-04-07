@@ -49,7 +49,7 @@ $ sudo apt install libboost1.55-all-dev
 端末で，EV3RTのパッケージをインストールした場所に移動して cfg をビルドする 
 
 <pre>
-$ cd hrp2/cfg
+$ cd ワークディレクトリのパス/ev3rt-beta6-3-release/hrp2/cfg
 $ make
 </pre>
 
