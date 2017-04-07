@@ -3,7 +3,7 @@
 現在(2017-04-04),TOPPERS/EV3RT開発環境を最短で構築する手順を示す。ユーザが多いと思われるWindows10を想定。
 macOSは公式ページ通りにやればできるが、そのうちAnsible版がかかれる予定。
 
-## Windows
+## Windows10
 
 最初は[公式の開発環境構築のマニュアル](http://dev.toppers.jp/trac_user/ev3pf/wiki/DevEnv#開発環境構築のマニュアル)の通りに進める。
 <pre>
