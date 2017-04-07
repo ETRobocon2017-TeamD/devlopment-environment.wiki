@@ -58,4 +58,17 @@ $ make
 
 ビルドしたアプリをロボットにインストールするため、ホストPCとロボットを接続しましよう。
 
+シリアル通信の場合
+
+http://www.mindsensors.com/ev3-and-nxt/40-console-adapter-for-ev3
+上記サイトからドライバを落とします。
+
+http://www.mindsensors.com/content/14-ev3console-usb-driver-installation-instructions
+http://www.besttechnology.co.jp/modules/knowledge/?Disable%20driver%20signature%20enforcement
+上記２サイトを参考に、無署名ドライバを無理にインストールします。
+
+https://afrel.co.jp/archives/7094
+EV3のポート１とEV3Consoleを繋ぎます。
+また、EV3ConsoleとホストPCを繋ぎます。
+
 
