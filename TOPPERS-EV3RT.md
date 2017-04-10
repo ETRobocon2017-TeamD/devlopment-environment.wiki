@@ -81,7 +81,7 @@ https://afrel.co.jp/archives/7094
 EV3のポート１とEV3Consoleを繋ぎます。
 また、EV3ConsoleとホストPCを繋ぎます。
 windowsではTeraTermでZMODEM通信によりアプリを送信できます。
-
+bashを使う場合はscreenでZMODEM通信できるようです。
 http://adammonsen.com/post/256
 
 ## Bluetooth通信の場合
