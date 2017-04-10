@@ -58,7 +58,15 @@ $ make
 
 ビルドしたアプリをロボットにインストールするため、ホストPCとロボットを接続しましよう。
 
-シリアル通信の場合
+# microUSBでSDカードマウントする場合
+
+この方法が最も簡単にアプリをデプロイできます。
+EV3に差し込まれた SDカード をマウントし、appを配置すると、ビルドしたアプリを動かせます。
+
+# シリアル通信の場合
+
+EV3ConsoleというUSB-EV3ポート変換アダプタを使ってシリアル通信する方法です。
+ログを出力させたり、実機デバッグする際に有効です。
 
 http://www.mindsensors.com/ev3-and-nxt/40-console-adapter-for-ev3
 上記サイトからドライバを落とします。
@@ -70,5 +78,11 @@ http://www.besttechnology.co.jp/modules/knowledge/?Disable%20driver%20signature%
 https://afrel.co.jp/archives/7094
 EV3のポート１とEV3Consoleを繋ぎます。
 また、EV3ConsoleとホストPCを繋ぎます。
+windowsではTeraTermでZMODEM通信によりアプリを送信できます。
 
+http://adammonsen.com/post/256
 
+# Bluetooth通信の場合
+
+ホストPCがBluetoothに対応している場合は、シリアルケーブル接続時と同様に通信できます。
+ただし、ブートログはその性質上撮りきれません。
