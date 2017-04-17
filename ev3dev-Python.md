@@ -45,13 +45,12 @@ _D:\DynaSystem\etrobo\share -public -name:share_
 [http://www.mede8erforum.com/index.php?topic=10625.0](http://www.mede8erforum.com/index.php?topic=10625.0)
 
 
----使ってはいけない
-winNFSd 
-https://sourceforge.net/projects/winnfsd/files/WinNFSd/
+使ってはいけない
+> winNFSd 
+> https://sourceforge.net/projects/winnfsd/files/WinNFSd/
+> コマンドプロンプト
+> winnfsd.exe -id 0 0 -log off D:\DynaSystem\etrobo\share
 
-コマンドプロンプト
-winnfsd.exe -id 0 0 -log off D:\DynaSystem\etrobo\share
--------------------
 
 How To Do It - EV3のセクション
 systemctl系のコマンドはsudoで
