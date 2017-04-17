@@ -19,7 +19,7 @@
 構築時の環境ではwindowsの共有IP:192.168.137.1
 EV3のIP:192.168.137.3
 
-win7だとドライバのインストールに失敗したので下記参照
+win7だとドライバのインストールに失敗したので下記参照（※Win10では問題なかった）
 このサイトのドライバのインストール以降の説明は混乱しやすいのでドライバのインストールが終わったら
 EV3devの公式サイト手順に戻る
 [https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking](https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking)
