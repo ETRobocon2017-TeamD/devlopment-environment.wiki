@@ -59,3 +59,21 @@ sudoersが登録済みなのかrobotユーザーで使える
 /etc/fstab の追記の際、Windows側のパスは、name指定したものを/付で記載。上記だと[/share]となる
 
 後は手順どおり
+
+# おまけ
+## [STEP5] Wi-FiでEV3に接続する
+[STEP5のネットワーク接続](http://www.ev3dev.org/docs/networking/)の手順は幾つか方法があるが、
+Wi-Fiドングルを使用するのが最も簡単。
+
+### 前提
+* [Getting Started with ev3dev](http://www.ev3dev.org/docs/getting-started/)のSTEP4まで完了していること
+* LinuxをサポートしているWi-Fiドングルを用意すること  
+    ※[BUFFALO WLI-UC-GNME](http://www.yodobashi.com/ec/product/100000001002815305/index.html?gad1=&gad2=g&gad3=&gad4=56278881131&gad5=16678046639343076034&gad6=1o1&xfr=pla&gclid=CLmo7taEpNMCFYGWvAod4rUNlQ)で動作確認
+
+### 手順
+1. EV3のメニューから`Wireless and Networks`を選択
+1. `Wi-Fi`を選択
+1. `Start Scan`を選択してアクセスポイントを検索
+1. Networksの一覧から目的のアクセスポイントを選ぶ
+1. `Connect`を選択
+1. 上部のStatus表示が`Status: Online`になったら成功
