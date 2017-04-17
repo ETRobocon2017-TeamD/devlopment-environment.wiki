@@ -40,7 +40,7 @@ hanewinNFSServerを使う
 
 Exportに以下のように記載し、名前指定する
 (名前指定無しだとEv3からのWindowsパスの指定がうまく出来ない、っぽい)
-_D:\DynaSystem\etrobo\share -public -name:share_
+_D:\etrobo\share -public -name:share_
 
 [http://www.mede8erforum.com/index.php?topic=10625.0](http://www.mede8erforum.com/index.php?topic=10625.0)
 
@@ -49,7 +49,7 @@ _D:\DynaSystem\etrobo\share -public -name:share_
 > winNFSd 
 > https://sourceforge.net/projects/winnfsd/files/WinNFSd/
 > コマンドプロンプト
-> winnfsd.exe -id 0 0 -log off D:\DynaSystem\etrobo\share
+> winnfsd.exe -id 0 0 -log off D:\etrobo\share
 
 
 How To Do It - EV3のセクション
