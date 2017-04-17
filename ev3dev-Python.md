@@ -74,6 +74,6 @@ Wi-Fiドングルを使用するのが最も簡単。
 1. EV3のメニューから`Wireless and Networks`を選択
 1. `Wi-Fi`を選択
 1. `Start Scan`を選択してアクセスポイントを検索
-1. Networksの一覧から目的のアクセスポイントを選ぶ
+1. Networksの一覧から目的のアクセスポイントを選択
 1. `Connect`を選択
 1. 上部のStatus表示が`Status: Online`になったら成功
