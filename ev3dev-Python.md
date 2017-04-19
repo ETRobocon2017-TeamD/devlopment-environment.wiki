@@ -37,7 +37,7 @@
 > EV3devの公式サイト手順に戻る
 > [https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking](https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking)
 
-windowsからのファイル共有
+## windowsからのファイル共有
 [http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/](http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/)
 
 winNFSd は win7 64bitだと動かず(多分win10も？)
