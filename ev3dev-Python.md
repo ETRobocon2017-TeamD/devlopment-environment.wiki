@@ -1,33 +1,41 @@
+# ev3devのセットアップ～ファイル共有環境構築
 ホストPC:Win7 64bit
 
+公式の開発環境ガイド
 [http://etrobocon.github.io/etroboEV3/](http://etrobocon.github.io/etroboEV3/)
 
 [https://github.com/ETrobocon/etroboEV3/wiki](https://github.com/ETrobocon/etroboEV3/wiki)
 
-[http://www.ev3dev.org/docs/getting-started/](http://www.ev3dev.org/docs/getting-started/)
-このサイトの手順に従います
-[Download for LEGO MindStorms EV3]でダウンロード
+## ev3devセットアップ
+[http://www.ev3dev.org/docs/getting-started/](Getting Started with ev3dev)の手順に従います
 
-[https://etcher.io/](https://etcher.io/)
-からイメージ焼きツール
+1.[Download for LEGO MindStorms EV3]からイメージをダウンロード
+1.[https://etcher.io/](https://etcher.io/)のサイトに行きイメージ焼きツールをダウンロード
+1.PCにSDカードを刺し、イメージ焼きツールを起動、手順に従ってダウンロードしたイメージを書き込む
+1.イメージを焼いたSDをEV3本体にさして起動(起動後、[http://www.ev3dev.org/docs/getting-started/](Getting Started with ev3dev)のStep4の様な画面が出れば成功)
 
-イメージを焼いた後SDさして起動
-起動確認
+## ev3devとUSBでネットワーク共有～ssh接続
+[http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/](Connecting to the Internet via USB)の手順に従います。
+1.ホストPCの「デバイスとプリンタ」画面を開く
+1.EV3本体とPCをminiUSBで接続
+1.自動でドライバがインストールされる(Windows10)※Windows7は下記参照
+1.コントロールパネルより、ネットワーク設定画面にて、インターネット接続済みのアダプタを右クリック→プロパティ→共有
+1.ネットワークを介して～をチェックして共有を許可する
+1.共有アドレスが表示されるのでメモする
+1.USB接続時に追加されたネットワークアダプタを右クリック→プロパティ→IPv4の設定を開く
+1.メモした共有IPを入力
+1.teratermなど、ターミナルソフトをホストPCにインストール
+1.ターミナルソフトでEV3(192.168.137.3)に接続
+> ID:robot
+> pass:maker
 
-[http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/)
-でUSB経由のネットワーク接続
-構築時の環境ではwindowsの共有IP:192.168.137.1
-EV3のIP:192.168.137.3
+* 構築時の環境ではwindowsの共有IP:192.168.137.1
+* EV3のIP:192.168.137.3
 
-win7だとドライバのインストールに失敗したので下記参照（※Win10では問題なかった）
-このサイトのドライバのインストール以降の説明は混乱しやすいのでドライバのインストールが終わったら
-EV3devの公式サイト手順に戻る
-[https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking](https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking)
-
-teratermでEV3(192.168.137.3)に接続
-ID:robot
-pass:maker
-
+> win7だとドライバのインストールに失敗したので下記参照
+> このサイトのドライバのインストール以降の説明は混乱しやすいのでドライバのインストールが終わったら
+> EV3devの公式サイト手順に戻る
+> [https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking](https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking)
 
 windowsからのファイル共有
 [http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/](http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/)
