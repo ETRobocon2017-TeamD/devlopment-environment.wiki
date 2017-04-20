@@ -7,15 +7,16 @@
 [https://github.com/ETrobocon/etroboEV3/wiki](https://github.com/ETrobocon/etroboEV3/wiki)
 
 ## ev3devセットアップ
-[http://www.ev3dev.org/docs/getting-started/](Getting Started with ev3dev)の手順に従います
+[Getting Started with ev3dev](http://www.ev3dev.org/docs/getting-started/)
+の手順に従います
 
-1. [Download for LEGO MindStorms EV3]からイメージをダウンロード
+1. `Download for LEGO MindStorms EV3`からイメージをダウンロード
 1. [https://etcher.io/](https://etcher.io/)のサイトに行きイメージ焼きツールをダウンロード
 1. PCにSDカードを刺し、イメージ焼きツールを起動、手順に従ってダウンロードしたイメージを書き込む
-1. イメージを焼いたSDをEV3本体にさして起動(起動後、[http://www.ev3dev.org/docs/getting-started/](Getting Started with ev3dev)のStep4の様な画面が出れば成功)
+1. イメージを焼いたSDをEV3本体にさして起動(起動後、[Getting Started with ev3dev](http://www.ev3dev.org/docs/getting-started/)のStep4の様な画面が出れば成功)
 
 ## ev3devとUSBでネットワーク共有～ssh接続
-[http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/](Connecting to the Internet via USB)の手順に従います。
+[Connecting to the Internet via USB](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/)の手順に従います。
 1. ホストPCの「デバイスとプリンタ」画面を開く
 1. EV3本体とPCをminiUSBで接続
 1. 自動でドライバがインストールされる(Windows10)※Windows7は下記参照
@@ -27,18 +28,21 @@
 1. teratermなど、ターミナルソフトをホストPCにインストール
 1. ターミナルソフトでEV3(192.168.137.3)に接続
 > ID:robot
+>
 > pass:maker
 
 * 構築時の環境ではwindowsの共有IP:192.168.137.1
 * EV3のIP:192.168.137.3
 
 > win7だとドライバのインストールに失敗したので下記参照
+>
 > このサイトのドライバのインストール以降の説明は混乱しやすいのでドライバのインストールが終わったら
 > EV3devの公式サイト手順に戻る
+>
 > [https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking](https://github.com/ev3dev/ev3dev/wiki/Setting-Up-Windows-USB-Ethernet-Networking)
 
 ## windowsからのファイル共有
-[http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/](http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/)
+[Setting Up an NFS File Share](http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/)の手順に従います。
 
 winNFSd は win7 64bitだと動かず(多分win10も？)
 [http://saba-g.jp/wp/2014/02/28/post-1019/](http://saba-g.jp/wp/2014/02/28/post-1019/)
@@ -53,11 +57,11 @@ _D:\etrobo\share -public -name:share_
 [http://www.mede8erforum.com/index.php?topic=10625.0](http://www.mede8erforum.com/index.php?topic=10625.0)
 
 
-使ってはいけない
+> 使ってはいけない
+>
 > winNFSd 
+>
 > https://sourceforge.net/projects/winnfsd/files/WinNFSd/
-> コマンドプロンプト
-> winnfsd.exe -id 0 0 -log off D:\etrobo\share
 
 
 How To Do It - EV3のセクション
