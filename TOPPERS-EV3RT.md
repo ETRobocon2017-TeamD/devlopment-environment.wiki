@@ -19,7 +19,7 @@ $ tar xvf hrp2.tar.xz
 </pre>
 
 * Bash on Ubuntu on Windows をインストール
-* コマンドプロンプトで bash を たたき、ubuntu 14.04 を起動
+* コマンドプロンプトで bash を たたき、ubuntu を起動
 * ARM社が提供するGCC用APTリポジトリをapt sourceに追加する
 <pre>
 $ sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
@@ -39,9 +39,16 @@ $ sudo apt install gcc-arm-embedded
 $ sudo apt install u-boot-tools
 </pre>
 
-* EV3RTのコンフィギュレータ cfg のソースをビルドするために boost が必要。 windows10のubuntu-trustyだと 1.55 が最新。
+* EV3RTのコンフィギュレータ cfg のソースをビルドするために boost が必要。 
+
+Windows10 Aniversary Updateの場合
 <pre>
 $ sudo apt install libboost1.55-all-dev
+</pre>
+
+Windows10 Creaters Updateの場合
+<pre>
+$ sudo apt install libboost1.58-all-dev
 </pre>
 
 * EV3RTのコンフィギュレータのインストール
@@ -64,25 +71,6 @@ $ make
 
 この方法が最も簡単にアプリをデプロイできます。
 EV3に差し込まれた SDカード をマウントし、appを配置すると、ビルドしたアプリを動かせます。
-
-## シリアル通信の場合
-
-EV3ConsoleというUSB-EV3ポート変換アダプタを使ってシリアル通信する方法です。
-ログを出力させたり、実機デバッグする際に有効です。
-
-http://www.mindsensors.com/ev3-and-nxt/40-console-adapter-for-ev3
-上記サイトからドライバを落とします。
-
-http://www.mindsensors.com/content/14-ev3console-usb-driver-installation-instructions
-http://www.besttechnology.co.jp/modules/knowledge/?Disable%20driver%20signature%20enforcement
-上記２サイトを参考に、無署名ドライバを無理にインストールします。
-
-https://afrel.co.jp/archives/7094
-EV3のポート１とEV3Consoleを繋ぎます。
-また、EV3ConsoleとホストPCを繋ぎます。
-windowsではTeraTermでZMODEM通信によりアプリを送信できます。
-bashを使う場合はscreenでZMODEM通信できるようです。
-http://adammonsen.com/post/256
 
 ## Bluetooth通信の場合
 
