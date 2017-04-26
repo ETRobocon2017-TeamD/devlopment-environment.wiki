@@ -1,7 +1,7 @@
 EV3上で動作するETロボコン用ソフトウェアを開発するためには開発環境が必要です。
 ここでは各ターゲットプラットフォームごとに異なる構築手順を示します。
 
-[Devices]
+[Devices](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/Devices)
 
 [EV3RT/TOPPERS](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/TOPPERS-EV3RT)
 
