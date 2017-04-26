@@ -2,11 +2,13 @@
 
 ## ロボットA 4/28-5/7 HBさんへ貸出
 * ロボット(LEGO Mindstrom EV3)  Mさん貸与
+  * Brick  Mさん貸与
   * レゴパーツ Mさん貸与
   * 各種モーターx３ Mさん貸与
   * ジャイロセンサー Mさん貸与
   * 距離センサー Mさん貸与
   * Brick-Lego専用ケーブル７本 Mさん貸与
+  * バッテリー保持部カバー Mさん貸与
 * ロボットケース（発泡スチロール） HBさん貸与
 * microSDカード Transcend 32GB class10 EV3RT入り Mさん貸与
 * microSDカード HBさん貸与。
