@@ -1,0 +1,26 @@
+# 貸出可能なものリスト
+
+## ロボットA 4/28-5/7 HBさんへ貸出
+* ロボット(LEGO Mindstrom EV3)  Mさん貸与
+  * レゴパーツ Mさん貸与
+  * 各種モーターx３ Mさん貸与
+  * ジャイロセンサー Mさん貸与
+  * 距離センサー Mさん貸与
+  * Brick-Lego専用ケーブル７本 Mさん貸与
+* microSDカード Transcend 32GB class10 EV3RT入り Mさん貸与
+* microSDカード HBさん貸与。
+* USB-microSDカードアダプタ y-jono貸与。
+* 単三充電池 ENELOOP 6本 Mさん貸与
+* 専用充電池パック Mさん貸与
+* 専用充電池用ACアダプタ y-jono貸与。
+* ホストPC用　Bluetooth通信ドングル BSBT4D09BK ※SPPプロトコルでteraterm越しにシリアル通信できます。EV3RT/TOPPERSで。 y-jono貸与。
+（注：ドライバはTOSHIBAでないと動かないです。凶悪。要注意。） https://dynabook.com/assistpc/download/modify/soft/btswt/index_j.htm）
+* LEGOポートUSB変換アダプタ ev3console  ※ ホストPCとロボット間のシリアル通信に使えます。ev3devで。　y-jono貸与。
+* USBケーブル (A -> mini) ※ ホストPCからロボットのSDカードをストレージマウントするのに使えます。EV3RT/TOPPERSで。 y-jono貸与。
+* USBケーブル (A -> micro) ※ ev3consoleとホストPCを繋ぐのに利用します。 y-jono貸与。
+* 簡易コース y-jono貸与。
+
+## ロボットB 4/28-5/7 SMTさんへ貸出
+* [ ] リストTODO
+
+Mさん、Iさんの借り物とy-jonoの私物ですので、申請頂ければ利用可能です。貸与物なので破損は申し出てください。
