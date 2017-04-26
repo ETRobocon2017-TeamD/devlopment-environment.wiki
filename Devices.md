@@ -20,7 +20,9 @@
 * ホストPC用　Bluetooth通信ドングル BSBT4D09BK ※SPPプロトコルでteraterm越しにシリアル通信できます。EV3RT/TOPPERSにて確認。 y-jono貸与。
 （注：ドライバはTOSHIBAでないと動かないです。凶悪。要注意。） https://dynabook.com/assistpc/download/modify/soft/btswt/index_j.htm）
 * LEGOポートUSB変換アダプタ ev3console  ※ ホストPCとロボット間のシリアル通信に使えます。ev3devで。　y-jono貸与。
-* USBケーブル (A -> mini) ※ ホストPCからロボットのSDカードをストレージマウントするのに使えます。EV3RT/TOPPERSで。 y-jono貸与。
+* USBケーブル (A -> mini) y-jono貸与。
+  * (EV3RT/TOPPERS)ホストPCからロボットのSDカードをストレージマウントするのに使えます。
+  * (EV3DEV)ホストPCとの優先ネットワーク共有に使えます。ホストPCからロボットへSSH接続できます。
 * USBケーブル (A -> micro) ※ ev3consoleとホストPCを繋ぐのに利用します。 y-jono貸与。
 * 簡易ライントレースコース y-jono貸与。
 
