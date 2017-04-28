@@ -15,3 +15,7 @@
   - [EV3RT用のサンプル](https://github.com/ETrobocon/etroboEV3/tree/master/SampleCode/EV3way_EV3RT_sample)
 * [EV3のPythonライブラリ](https://github.com/rhempel/ev3dev-lang-python)
   - [APIドキュメント](http://python-ev3dev.readthedocs.io/en/latest/)
+
+## その他
+* [ETロボコンパターンランゲージ](http://www.washi.cs.waseda.ac.jp/etrobocon_pattern/index.html)  
+  - [とりあえずPID](http://www.washi.cs.waseda.ac.jp/etrobocon_pattern/patterns/pattern027.html)
