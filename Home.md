@@ -6,3 +6,6 @@ EV3上で動作するETロボコン用ソフトウェアを開発するために
 [EV3RT/TOPPERS](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/TOPPERS-EV3RT)
 
 [ev3dev/Python](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/ev3dev-Python)
+
+### おまけ
+[役に立ちそうなリンク集](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/リンク集)
