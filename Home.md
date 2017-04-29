@@ -7,5 +7,7 @@ EV3上で動作するETロボコン用ソフトウェアを開発するために
 
 [ev3dev/Python](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/ev3dev-Python)
 
+[EV3の充電と電池交換](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/battery_charging)
+
 ### おまけ
 [役に立ちそうなリンク集](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/links)
