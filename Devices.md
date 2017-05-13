@@ -1,6 +1,6 @@
 # 貸出可能なものリスト
 
-## ロボットA 4/28-5/7 HBさんへ貸出
+## ロボットA 5/13-14 y-jono貸出
 * ロボット(LEGO Mindstrom EV3)  Mさん貸与
   * Brick  Mさん貸与
   * レゴパーツ Mさん貸与
@@ -10,8 +10,8 @@
   * Brick-Lego専用ケーブル７本 Mさん貸与
   * バッテリー保持部カバー Mさん貸与
 * ロボットケース（発泡スチロール） HBさん貸与
-* microSDカード Transcend 32GB class10 EV3RT入り Mさん貸与
-* microSDカード HBさん貸与。
+* microSDカード Transcend 32GB class10 Mさん貸与
+* microSDカード SanDisk 32GB UHS-1 y-jono貸与。
 * 単三充電池 ENELOOP 6本 Mさん貸与
 * 専用充電池パック Mさん貸与
 * 専用充電池用ACアダプタ y-jono貸与。
@@ -26,7 +26,7 @@
 * USBケーブル (A -> micro) ※ ev3consoleとホストPCを繋ぐのに利用します。 y-jono貸与。
 * 簡易ライントレースコース y-jono貸与。
 
-## ロボットB 4/28-5/7 SMTさんへ貸出
+## ロボットB 5/13-14 HBさんへ貸出
 * ロボット(LEGO Mindstrom EV3)  Iさん貸与
   * Brick  Iさん貸与
   * レゴパーツ Iさん貸与
@@ -38,11 +38,12 @@
   * バッテリー保持部カバー Iさん貸与
 * 乾電池 6本 Iさん貸与
 * microSDカード Iさん貸与。
+* microSDカード SanDisk 32GB UHS-1 y-jono貸与。
 * USBケーブル (A -> mini) Iさん貸与。
   * (EV3RT/TOPPERS)ホストPCからロボットのSDカードをストレージマウントするのに使えます。
   * (EV3DEV)ホストPCとの優先ネットワーク共有に使えます。ホストPCからロボットへSSH接続できます。
 * USB Wifiドングル WLI-UC-GNME y-jono貸与。
 * ロボットケース（プラスチック） Iさん貸与
 
-Mさん、Iさん、HBさん、y-jonoの借り物と私物ですので、申請頂ければ利用可能です。貸与物なので破損は申し出てください。
+Mさん、Iさん、y-jonoの借り物と私物ですので、申請頂ければ利用可能です。貸与物なので破損は申し出てください。
 
