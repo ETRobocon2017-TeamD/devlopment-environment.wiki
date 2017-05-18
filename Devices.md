@@ -1,6 +1,6 @@
 # 貸出可能なものリスト
 
-## ロボットA 5/13-14 y-jono貸出
+## ロボットA 5/19 ykwさん貸出
 * ロボット(LEGO Mindstrom EV3)  Mさん貸与
   * Brick  Mさん貸与
   * レゴパーツ Mさん貸与
@@ -26,7 +26,7 @@
 * USBケーブル (A -> micro) ※ ev3consoleとホストPCを繋ぐのに利用します。 y-jono貸与。
 * 簡易ライントレースコース y-jono貸与。
 
-## ロボットB 5/13-14 HBさんへ貸出
+## ロボットB 5/13-14 y-jonoへ貸出
 * ロボット(LEGO Mindstrom EV3)  Iさん貸与
   * Brick  Iさん貸与
   * レゴパーツ Iさん貸与
