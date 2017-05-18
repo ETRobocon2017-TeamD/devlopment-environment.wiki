@@ -3,11 +3,11 @@ EV3上で動作するETロボコン用ソフトウェアを開発するために
 
 [Devices](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/Devices)
 
-[TOPPERS/EV3RT](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/TOPPERS-EV3RT)
+[EV3の充電と電池交換](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/battery_charging)
 
 [ev3dev/Python](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/ev3dev-Python)
 
-[EV3の充電と電池交換](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/battery_charging)
+[TOPPERS/EV3RT](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/TOPPERS-EV3RT)
 
 ### おまけ
 [役に立ちそうなリンク集](https://github.com/ETRobocon2017-TeamD/devlopment-environment/wiki/links)
