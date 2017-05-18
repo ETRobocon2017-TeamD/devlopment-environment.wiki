@@ -72,7 +72,7 @@ $ make
 この方法が最も簡単にアプリをデプロイできます。
 microSDカード をマウントし、appを所定のフォルダに配置すると、ビルドしたアプリを動かせます。
 
-## Bluetooth通信の場合
+## [Bluetooth通信の場合](http://dev.toppers.jp/trac_user/ev3pf/wiki/SampleProgram#Bluetoothまたはシリアルケーブルによるアプリケーションのロード方法)
 
 ホストPCがBluetoothに対応している場合は、シリアルケーブル接続時と同様に通信できます。
 ただし、ブートログはその性質上撮りきれません。
