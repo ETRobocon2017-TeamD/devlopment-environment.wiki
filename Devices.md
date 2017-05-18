@@ -26,7 +26,7 @@
 * USBケーブル (A -> micro) ※ ev3consoleとホストPCを繋ぐのに利用します。 y-jono貸与。
 * 簡易ライントレースコース y-jono貸与。
 
-## ロボットB 5/13-14 y-jonoへ貸出
+## ロボットB 5/19 y-jonoへ貸出
 * ロボット(LEGO Mindstrom EV3)  Iさん貸与
   * Brick  Iさん貸与
   * レゴパーツ Iさん貸与
