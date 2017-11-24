@@ -1,19 +1,19 @@
 # 貸出可能なものリスト
 
 ## ロボットA 9/16 y-jono貸出
-* ロボット(LEGO Mindstrom EV3)  Mさん貸与
-  * Brick  Mさん貸与
-  * レゴパーツ Mさん貸与
-  * 各種モーターx３ Mさん貸与
-  * ジャイロセンサー Mさん貸与
-  * 距離センサー Mさん貸与
-  * Brick-Lego専用ケーブル７本 Mさん貸与
-  * バッテリー保持部カバー Mさん貸与
-* ロボットケース（発泡スチロール） HBさん貸与
-* microSDカード Transcend 32GB class10 Mさん貸与
-* microSDカード SanDisk 32GB UHS-1 y-jono貸与。
-* 単三充電池 ENELOOP 6本 Mさん貸与
-* 専用充電池パック Mさん貸与
+* ~~ロボット(LEGO Mindstrom EV3)  Mさん貸与~~
+  * ~~Brick  Mさん貸与~~
+  * ~~レゴパーツ Mさん貸与~~
+  * ~~各種モーターx３ Mさん貸与~~
+  * ~~ジャイロセンサー Mさん貸与~~
+  * ~~距離センサー Mさん貸与~~
+  * ~~Brick-Lego専用ケーブル７本 Mさん貸与~~
+  * ~~バッテリー保持部カバー Mさん貸与~~
+* ~~ロボットケース（発泡スチロール） HBさん貸与~~
+* ~~microSDカード Transcend 32GB class10 Mさん貸与~~ -> 場所が不明に
+* ~~microSDカード SanDisk 32GB UHS-1 y-jono貸与。~~ -> Mさんへ返却
+* ~~単三充電池 ENELOOP 6本 Mさん貸与~~
+* ~~専用充電池パック Mさん貸与~~
 * 専用充電池用ACアダプタ y-jono貸与。
 * USB microSDカードリーダ y-jono貸与。
 * USB Wifiドングル WLI-UC-GNME y-jono貸与。
